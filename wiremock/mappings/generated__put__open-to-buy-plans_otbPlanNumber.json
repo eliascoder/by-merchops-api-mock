@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] PUT /mms/open-to-buy-plans/{otbPlanNumber}",
+  "priority": 110,
+  "request": {
+    "method": "PUT",
+    "urlPathTemplate": "/mms/open-to-buy-plans/{otbPlanNumber}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "putOpenToBuyPlansByOtbplannumber"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"putOpenToBuyPlansByOtbplannumber\",\n  \"summary\": \"Actualizar plan OTB.\",\n  \"method\": \"PUT\",\n  \"path\": \"/mms/open-to-buy-plans/{otbPlanNumber}\",\n  \"resource\": \"open to buy plans otbPlanNumber\",\n  \"status\": \"UPDATED\",\n  \"message\": \"Resource updated by baseline mapping.\",\n  \"keys\": {\n    \"otbPlanNumber\": \"{{request.path.otbPlanNumber}}\"\n  }\n}"
+  }
+}

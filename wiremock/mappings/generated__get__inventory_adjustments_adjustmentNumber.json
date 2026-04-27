@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/inventory/adjustments/{adjustmentNumber}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/inventory/adjustments/{adjustmentNumber}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getInventoryAdjustmentsByAdjustmentnumber"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getInventoryAdjustmentsByAdjustmentnumber\",\n  \"summary\": \"Consultar ajuste de inventario.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/inventory/adjustments/{adjustmentNumber}\",\n  \"resource\": \"inventory adjustments adjustmentNumber\",\n  \"keys\": {\n    \"adjustmentNumber\": \"{{request.path.adjustmentNumber}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

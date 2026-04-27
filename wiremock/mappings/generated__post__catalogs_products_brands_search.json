@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/catalogs/products/brands/search",
+  "priority": 100,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/catalogs/products/brands/search"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postCatalogsProducts_brandsSearch"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postCatalogsProducts_brandsSearch\",\n  \"summary\": \"Buscar marcas de producto.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/catalogs/products/brands/search\",\n  \"type\": \"SearchResponse\",\n  \"page\": 0,\n  \"pageSize\": 50,\n  \"total\": 1,\n  \"hasMore\": false,\n  \"items\": [\n    {\n      \"id\": \"CATALOGS_PRODUCTS_BRANDS_SEARCH-001\",\n      \"description\": \"Baseline search item for catalogs products brands search\"\n    }\n  ]\n}"
+  }
+}

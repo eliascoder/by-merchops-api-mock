@@ -1,0 +1,9 @@
+services:
+  wiremock:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ${WIREMOCK_IMAGE_NAME:-by-mms-api-mock:latest}
+    container_name: ${WIREMOCK_CONTAINER_NAME:-by-mms-api-mock}
+    ports:
+      - "${WIREMOCK_HOST_PORT:-8089}:8080"

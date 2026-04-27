@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] PATCH /mms/purchase-orders/{purchaseOrderNumber}/status",
+  "priority": 110,
+  "request": {
+    "method": "PATCH",
+    "urlPathTemplate": "/mms/purchase-orders/{purchaseOrderNumber}/status"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "patchPurchaseOrdersByPurchaseordernumberStatus"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"patchPurchaseOrdersByPurchaseordernumberStatus\",\n  \"summary\": \"Actualizar estado funcional de la OC.\",\n  \"method\": \"PATCH\",\n  \"path\": \"/mms/purchase-orders/{purchaseOrderNumber}/status\",\n  \"resource\": \"purchase orders purchaseOrderNumber status\",\n  \"status\": \"UPDATED\",\n  \"message\": \"Resource updated by baseline mapping.\",\n  \"keys\": {\n    \"purchaseOrderNumber\": \"{{request.path.purchaseOrderNumber}}\"\n  }\n}"
+  }
+}

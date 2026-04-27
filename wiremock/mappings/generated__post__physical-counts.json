@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/physical-counts",
+  "priority": 100,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/physical-counts"
+  },
+  "response": {
+    "status": 201,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postPhysicalCounts"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postPhysicalCounts\",\n  \"summary\": \"Crear documento de conteo físico.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/physical-counts\",\n  \"resource\": \"physical counts\",\n  \"status\": \"CREATED\",\n  \"message\": \"Resource created by baseline mapping.\",\n  \"id\": \"{{randomValue type='UUID'}}\"\n}"
+  }
+}

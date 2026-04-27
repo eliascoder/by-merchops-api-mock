@@ -1,0 +1,22 @@
+{
+  "name": "[manual] GET /mms/products/changes - lastSync empty",
+  "priority": 2,
+  "request": {
+    "method": "GET",
+    "urlPath": "/mms/products/changes",
+    "queryParameters": {
+      "lastSync": {
+        "equalTo": ""
+      }
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "manual-priority"
+    },
+    "transformers": ["response-template"],
+    "bodyFileName": "products-changes-400.json.hbs"
+  }
+}

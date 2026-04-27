@@ -1,0 +1,45 @@
+{
+  "name": "[manual] POST /mms/purchase-orders - allowed vendor and product",
+  "priority": 10,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/purchase-orders",
+    "headers": {
+      "Content-Type": {
+        "contains": "application/json"
+      }
+    },
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": "$.header.vendorNumber"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].productNumber"
+      },
+      {
+        "matchesJsonPath": {
+          "expression": "$.header.vendorNumber",
+          "matches": "VENDOR-00[12]"
+        }
+      },
+      {
+        "matchesJsonPath": {
+          "expression": "$.lines[0].productNumber",
+          "matches": "SKU-(502678|401245)"
+        }
+      }
+    ]
+  },
+  "response": {
+    "status": 201,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "manual-priority",
+      "X-Mock-Operation": "postPurchaseOrders"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "bodyFileName": "purchase-orders-post-201.json.hbs"
+  }
+}

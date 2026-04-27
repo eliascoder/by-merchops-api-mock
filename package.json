@@ -1,0 +1,20 @@
+{
+  "name": "by-merchops-api-mock",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mock server local de MMS/MerchOps con WireMock OSS y Docker Compose.",
+  "scripts": {
+    "generate": "node scripts/generate-baseline-mappings.js",
+    "verify": "node scripts/verify-project.js",
+    "refresh": "npm run generate && npm run verify",
+    "smoke": "node scripts/smoke-test.js",
+    "docker:up": "docker compose up -d --build",
+    "docker:down": "docker compose down --remove-orphans",
+    "docker:logs": "docker compose logs -f wiremock",
+    "docker:up:deploy": "docker compose -f docker-compose.deploy.yml up -d --build",
+    "docker:down:deploy": "docker compose -f docker-compose.deploy.yml down --remove-orphans"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

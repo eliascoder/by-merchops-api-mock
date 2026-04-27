@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/products",
+  "priority": 100,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/products"
+  },
+  "response": {
+    "status": 201,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postProducts"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postProducts\",\n  \"summary\": \"Crear producto.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/products\",\n  \"resource\": \"products\",\n  \"status\": \"CREATED\",\n  \"message\": \"Resource created by baseline mapping.\",\n  \"id\": \"{{randomValue type='UUID'}}\"\n}"
+  }
+}

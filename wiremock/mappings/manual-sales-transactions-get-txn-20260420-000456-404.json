@@ -1,0 +1,23 @@
+{
+  "name": "[manual] GET /mms/sales/transactions/{salesTransactionNumber} - TXN-20260420-000456 not found",
+  "priority": 10,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/sales/transactions/{salesTransactionNumber}",
+    "pathParameters": {
+      "salesTransactionNumber": {
+        "matches": "^TXN-20260420-000456$"
+      }
+    }
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "manual-priority",
+      "X-Mock-Operation": "getSalesTransactionsBySalestransactionnumber"
+    },
+    "transformers": ["response-template"],
+    "bodyFileName": "api-error-404.json.hbs"
+  }
+}

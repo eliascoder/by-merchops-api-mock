@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/incoterms/{incotermCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/incoterms/{incotermCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsIncotermsByIncotermCode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsIncotermsByIncotermCode\",\n  \"summary\": \"Consultar incoterm.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/incoterms/{incotermCode}\",\n  \"resource\": \"catalogs incoterms incotermCode\",\n  \"keys\": {\n    \"incotermCode\": \"{{request.path.incotermCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

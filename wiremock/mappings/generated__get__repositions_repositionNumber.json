@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/repositions/{repositionNumber}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/repositions/{repositionNumber}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getRepositionsByRepositionnumber"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getRepositionsByRepositionnumber\",\n  \"summary\": \"Consultar reposición.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/repositions/{repositionNumber}\",\n  \"resource\": \"repositions repositionNumber\",\n  \"keys\": {\n    \"repositionNumber\": \"{{request.path.repositionNumber}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

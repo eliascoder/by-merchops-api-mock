@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/inventory/types/{inventoryTypeCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/inventory/types/{inventoryTypeCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsInventory_typesByInventoryTypeCode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsInventory_typesByInventoryTypeCode\",\n  \"summary\": \"Consultar tipo de inventario.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/inventory/types/{inventoryTypeCode}\",\n  \"resource\": \"catalogs inventory types inventoryTypeCode\",\n  \"keys\": {\n    \"inventoryTypeCode\": \"{{request.path.inventoryTypeCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/po/line/status/{poLineStatusCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/po/line/status/{poLineStatusCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsPo_line_statusByPoLineStatusCode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsPo_line_statusByPoLineStatusCode\",\n  \"summary\": \"Consultar estado de línea de purchase order.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/po/line/status/{poLineStatusCode}\",\n  \"resource\": \"catalogs po line status poLineStatusCode\",\n  \"keys\": {\n    \"poLineStatusCode\": \"{{request.path.poLineStatusCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

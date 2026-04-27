@@ -1,0 +1,11 @@
+{
+  "type": "API_ERROR",
+  "status": 404,
+  "code": "NOT_FOUND",
+  "message": "No existe un recurso simulado para el valor solicitado en {{request.path}}.",
+  "path": "{{request.path}}",
+  "details": {
+    "country": "{{val request.headers.X-country or='N/A'}}",
+    "traceId": "{{val request.headers.X-B3-TraceId or='N/A'}}"
+  }
+}

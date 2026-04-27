@@ -1,0 +1,13 @@
+{
+  "resource": "AnnualPurchaseBudget",
+  "operation": "CREATE",
+  "status": "CREATED",
+  "id": "{{jsonPath request.body '$.purchaseBudgetNumber'}}",
+  "purchaseBudgetNumber": "{{jsonPath request.body '$.purchaseBudgetNumber'}}",
+  "message": "APB creada por el mock local.",
+  "country": "{{val request.headers.X-country or='N/A'}}",
+  "trace": {
+    "traceId": "{{val request.headers.X-B3-TraceId or='N/A'}}",
+    "spanId": "{{val request.headers.X-B3-SpanId or='N/A'}}"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "[manual] PUT /mms/annual-purchase-budgets/{purchaseBudgetNumber} - invalid business key",
+  "priority": 5,
+  "request": {
+    "method": "PUT",
+    "urlPathTemplate": "/mms/annual-purchase-budgets/{purchaseBudgetNumber}",
+    "pathParameters": {
+      "purchaseBudgetNumber": {
+        "doesNotMatch": "^[A-Z0-9-]{5,30}$"
+      }
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "manual-priority"
+    },
+    "transformers": ["response-template"],
+    "bodyFileName": "annual-purchase-budgets-put-invalid-number-400.json.hbs"
+  }
+}

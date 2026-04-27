@@ -1,0 +1,22 @@
+{
+  "name": "[manual] GET /mms/catalogs/countries/{countryCode} - known country",
+  "priority": 10,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/countries/{countryCode}",
+    "pathParameters": {
+      "countryCode": {
+        "matches": "^(SV|GT|HN|NI|CR|PA)$"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "manual-priority"
+    },
+    "transformers": ["response-template"],
+    "bodyFileName": "catalog-country-get-200.json.hbs"
+  }
+}

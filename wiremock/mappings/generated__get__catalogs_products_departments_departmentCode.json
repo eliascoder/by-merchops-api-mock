@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/products/departments/{departmentCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/products/departments/{departmentCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsProducts_departmentsByDepartmentCode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsProducts_departmentsByDepartmentCode\",\n  \"summary\": \"Consultar departamento de producto.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/products/departments/{departmentCode}\",\n  \"resource\": \"catalogs products departments departmentCode\",\n  \"keys\": {\n    \"departmentCode\": \"{{request.path.departmentCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

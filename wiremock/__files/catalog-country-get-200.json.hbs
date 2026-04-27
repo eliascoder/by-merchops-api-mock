@@ -1,0 +1,8 @@
+{
+  "catalog": "countries",
+  "code": "{{request.path.countryCode}}",
+  "name": "Known country {{request.path.countryCode}}",
+  "statusCode": "ACTIVE",
+  "country": "{{request.path.countryCode}}",
+  "requestedCountryHeader": "{{val request.headers.X-country or='N/A'}}"
+}

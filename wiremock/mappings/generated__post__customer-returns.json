@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/customer-returns",
+  "priority": 100,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/customer-returns"
+  },
+  "response": {
+    "status": 201,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postCustomerReturns"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postCustomerReturns\",\n  \"summary\": \"Crear devolución de cliente.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/customer-returns\",\n  \"resource\": \"customer returns\",\n  \"status\": \"CREATED\",\n  \"message\": \"Resource created by baseline mapping.\",\n  \"id\": \"{{randomValue type='UUID'}}\"\n}"
+  }
+}

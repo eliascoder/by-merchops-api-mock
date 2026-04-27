@@ -1,0 +1,12 @@
+{
+  "type": "API_ERROR",
+  "status": 400,
+  "code": "INVALID_ANNUAL_PURCHASE_BUDGET",
+  "message": "El body de actualización debe incluir como mínimo fiscalYear y organizationNumbers[0].",
+  "path": "{{request.path}}",
+  "details": {
+    "purchaseBudgetNumber": "{{request.path.purchaseBudgetNumber}}",
+    "country": "{{val request.headers.X-country or='N/A'}}",
+    "traceId": "{{val request.headers.X-B3-TraceId or='N/A'}}"
+  }
+}

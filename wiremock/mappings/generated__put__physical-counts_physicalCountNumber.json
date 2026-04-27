@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] PUT /mms/physical-counts/{physicalCountNumber}",
+  "priority": 110,
+  "request": {
+    "method": "PUT",
+    "urlPathTemplate": "/mms/physical-counts/{physicalCountNumber}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "putPhysicalCountsByPhysicalcountnumber"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"putPhysicalCountsByPhysicalcountnumber\",\n  \"summary\": \"Actualizar conteo físico.\",\n  \"method\": \"PUT\",\n  \"path\": \"/mms/physical-counts/{physicalCountNumber}\",\n  \"resource\": \"physical counts physicalCountNumber\",\n  \"status\": \"UPDATED\",\n  \"message\": \"Resource updated by baseline mapping.\",\n  \"keys\": {\n    \"physicalCountNumber\": \"{{request.path.physicalCountNumber}}\"\n  }\n}"
+  }
+}

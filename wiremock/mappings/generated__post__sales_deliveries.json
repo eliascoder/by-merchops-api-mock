@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/sales/deliveries",
+  "priority": 100,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/sales/deliveries"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postSalesDeliveries"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postSalesDeliveries\",\n  \"summary\": \"Registrar evento de entrega asociado a venta.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/sales/deliveries\",\n  \"resource\": \"sales deliveries\",\n  \"status\": \"CREATED\",\n  \"message\": \"Resource created by baseline mapping.\",\n  \"id\": \"{{randomValue type='UUID'}}\"\n}"
+  }
+}

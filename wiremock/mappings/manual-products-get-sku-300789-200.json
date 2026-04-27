@@ -1,0 +1,23 @@
+{
+  "name": "[manual] GET /mms/products/{productNumber} - SKU-300789 refrigerator",
+  "priority": 10,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/products/{productNumber}",
+    "pathParameters": {
+      "productNumber": {
+        "matches": "^SKU-300789$"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "manual-priority",
+      "X-Mock-Operation": "getProductsByProductnumber"
+    },
+    "transformers": ["response-template"],
+    "bodyFileName": "product-get-sku-300789-200.json.hbs"
+  }
+}

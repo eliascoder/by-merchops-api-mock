@@ -1,0 +1,33 @@
+{
+  "name": "[manual] POST /mms/vendors/search - Indufom bed supplier",
+  "priority": 10,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/vendors/search",
+    "headers": {
+      "Content-Type": {
+        "contains": "application/json"
+      }
+    },
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": "$.vendorNumbers"
+      },
+      {
+        "matchesJsonPath": "$.vendorNumbers[?(@ == 'VEND-FURN-2201')]"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "manual-priority",
+      "X-Mock-Operation": "postVendorsSearch"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "bodyFileName": "vendors-search-indufom-200.json.hbs"
+  }
+}

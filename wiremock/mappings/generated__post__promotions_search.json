@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/promotions/search",
+  "priority": 100,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/promotions/search"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postPromotionsSearch"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postPromotionsSearch\",\n  \"summary\": \"Buscar promociones.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/promotions/search\",\n  \"type\": \"SearchResponse\",\n  \"page\": 0,\n  \"pageSize\": 50,\n  \"total\": 1,\n  \"hasMore\": false,\n  \"items\": [\n    {\n      \"id\": \"PROMOTIONS_SEARCH-001\",\n      \"description\": \"Baseline search item for promotions search\"\n    }\n  ]\n}"
+  }
+}

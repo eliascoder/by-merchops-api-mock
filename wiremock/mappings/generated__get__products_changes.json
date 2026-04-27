@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/products/changes",
+  "priority": 100,
+  "request": {
+    "method": "GET",
+    "urlPath": "/mms/products/changes"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getProductsChanges"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getProductsChanges\",\n  \"summary\": \"Descarga incremental de productos.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/products/changes\",\n  \"type\": \"ChangeFeed\",\n  \"lastSyncApplied\": \"{{request.query.lastSync}}\",\n  \"nextSync\": \"2026-01-15T10:45:00Z\",\n  \"hasMore\": false,\n  \"count\": 1,\n  \"items\": [\n    {\n      \"id\": \"PRODUCTS_CHANGES-001\",\n      \"description\": \"Baseline change item for products changes\",\n      \"changeType\": \"UPDATED\"\n    }\n  ]\n}"
+  }
+}

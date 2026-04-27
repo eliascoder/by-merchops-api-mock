@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/store-types/{storeTypeCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/store-types/{storeTypeCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsStoreTypesByStoreTypeCode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsStoreTypesByStoreTypeCode\",\n  \"summary\": \"Consultar tipo de tienda.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/store-types/{storeTypeCode}\",\n  \"resource\": \"catalogs store types storeTypeCode\",\n  \"keys\": {\n    \"storeTypeCode\": \"{{request.path.storeTypeCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

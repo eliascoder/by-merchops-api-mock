@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/products/brands/{brandCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/products/brands/{brandCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsProducts_brandsByBrandCode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsProducts_brandsByBrandCode\",\n  \"summary\": \"Consultar marca de producto.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/products/brands/{brandCode}\",\n  \"resource\": \"catalogs products brands brandCode\",\n  \"keys\": {\n    \"brandCode\": \"{{request.path.brandCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

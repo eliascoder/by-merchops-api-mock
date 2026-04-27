@@ -1,0 +1,33 @@
+{
+  "name": "[manual] POST /mms/annual-purchase-budgets - valid body",
+  "priority": 10,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/annual-purchase-budgets",
+    "headers": {
+      "Content-Type": {
+        "contains": "application/json"
+      }
+    },
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": "$.purchaseBudgetNumber"
+      },
+      {
+        "matchesJsonPath": "$.fiscalYear"
+      },
+      {
+        "matchesJsonPath": "$.organizationNumbers[0]"
+      }
+    ]
+  },
+  "response": {
+    "status": 201,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "manual-priority"
+    },
+    "transformers": ["response-template"],
+    "bodyFileName": "annual-purchase-budgets-post-201.json.hbs"
+  }
+}

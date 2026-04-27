@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/annual-purchase-budgets/{purchaseBudgetNumber}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/annual-purchase-budgets/{purchaseBudgetNumber}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getAnnualPurchaseBudgetsByPurchasebudgetnumber"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getAnnualPurchaseBudgetsByPurchasebudgetnumber\",\n  \"summary\": \"Consultar APB.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/annual-purchase-budgets/{purchaseBudgetNumber}\",\n  \"resource\": \"annual purchase budgets purchaseBudgetNumber\",\n  \"keys\": {\n    \"purchaseBudgetNumber\": \"{{request.path.purchaseBudgetNumber}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

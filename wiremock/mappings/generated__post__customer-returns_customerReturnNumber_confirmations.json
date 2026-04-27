@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/customer-returns/{customerReturnNumber}/confirmations",
+  "priority": 110,
+  "request": {
+    "method": "POST",
+    "urlPathTemplate": "/mms/customer-returns/{customerReturnNumber}/confirmations"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postCustomerReturnsByCustomerreturnnumberConfirmations"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postCustomerReturnsByCustomerreturnnumberConfirmations\",\n  \"summary\": \"Confirmar devolución de cliente.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/customer-returns/{customerReturnNumber}/confirmations\",\n  \"resource\": \"customer returns customerReturnNumber confirmations\",\n  \"status\": \"CREATED\",\n  \"message\": \"Resource created by baseline mapping.\",\n  \"id\": \"{{randomValue type='UUID'}}\"\n}"
+  }
+}

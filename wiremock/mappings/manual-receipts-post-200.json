@@ -1,0 +1,69 @@
+{
+  "name": "[manual] POST /mms/receipts - flexible structured receipt body",
+  "priority": 10,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/receipts",
+    "headers": {
+      "Content-Type": {
+        "contains": "application/json"
+      }
+    },
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": "$.header.techKey"
+      },
+      {
+        "matchesJsonPath": "$.header.receivingSessionId"
+      },
+      {
+        "matchesJsonPath": "$.header.transactionType"
+      },
+      {
+        "matchesJsonPath": "$.header.organizationNumber"
+      },
+      {
+        "matchesJsonPath": "$.header.sessionOpenedDate"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].techKey"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].transactionType"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].receivingSessionId"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].documentNumber"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].basUserName"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].purchaseOrderNumber"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].productNumber"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].rcvDate"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].dateCreated"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "manual-priority",
+      "X-Mock-Operation": "postReceipts"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "bodyFileName": "receipts-post-200.json.hbs"
+  }
+}

@@ -1,0 +1,11 @@
+services:
+  wiremock:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ${WIREMOCK_IMAGE_NAME:-by-merchops-api-mock:local}
+    container_name: ${WIREMOCK_CONTAINER_NAME:-by-merchops-api-mock}
+    ports:
+      - "${WIREMOCK_HOST_PORT:-8089}:8080"
+    volumes:
+      - ./wiremock:/home/wiremock

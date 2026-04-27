@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/return-reasons/{reasonCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/return-reasons/{reasonCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsReturnReasonsByReasoncode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsReturnReasonsByReasoncode\",\n  \"summary\": \"Consultar catálogo explícito return-reasons.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/return-reasons/{reasonCode}\",\n  \"resource\": \"catalogs return reasons reasonCode\",\n  \"keys\": {\n    \"reasonCode\": \"{{request.path.reasonCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

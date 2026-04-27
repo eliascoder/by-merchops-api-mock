@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/sales/transactions/search",
+  "priority": 100,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/sales/transactions/search"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postSalesTransactionsSearch"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postSalesTransactionsSearch\",\n  \"summary\": \"Buscar transacciones de venta.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/sales/transactions/search\",\n  \"type\": \"SearchResponse\",\n  \"page\": 0,\n  \"pageSize\": 50,\n  \"total\": 1,\n  \"hasMore\": false,\n  \"items\": [\n    {\n      \"id\": \"SALES_TRANSACTIONS_SEARCH-001\",\n      \"description\": \"Baseline search item for sales transactions search\"\n    }\n  ]\n}"
+  }
+}

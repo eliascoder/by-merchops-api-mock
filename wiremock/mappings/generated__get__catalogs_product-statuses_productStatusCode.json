@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/product-statuses/{productStatusCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/product-statuses/{productStatusCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsProductStatusesByProductstatuscode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsProductStatusesByProductstatuscode\",\n  \"summary\": \"Consultar catálogo explícito product-statuses.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/product-statuses/{productStatusCode}\",\n  \"resource\": \"catalogs product statuses productStatusCode\",\n  \"keys\": {\n    \"productStatusCode\": \"{{request.path.productStatusCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

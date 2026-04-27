@@ -1,0 +1,81 @@
+{
+  "name": "[manual] POST /mms/sales/transactions - flexible structured sales transaction body",
+  "priority": 10,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/sales/transactions",
+    "headers": {
+      "Content-Type": {
+        "contains": "application/json"
+      }
+    },
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": "$.header.transSession"
+      },
+      {
+        "matchesJsonPath": "$.header.transUser"
+      },
+      {
+        "matchesJsonPath": "$.header.transBatchDate"
+      },
+      {
+        "matchesJsonPath": "$.header.transSource"
+      },
+      {
+        "matchesJsonPath": "$.header.transStatus"
+      },
+      {
+        "matchesJsonPath": "$.header.transAudited"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].transSession"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].transSequence"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].transDate"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].transCurrCode"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].transOrgLvlNumber"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].transPrdLvlNumber"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].transQty"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].transRetl"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].transVat"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].transExtRetl"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].transExtVat"
+      },
+      {
+        "matchesJsonPath": "$.lines[0].transRef"
+      }
+    ]
+  },
+  "response": {
+    "status": 201,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "manual-priority",
+      "X-Mock-Operation": "postSalesTransactions"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "bodyFileName": "sales-transactions-post-201.json.hbs"
+  }
+}

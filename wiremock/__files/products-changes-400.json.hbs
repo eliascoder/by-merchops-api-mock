@@ -1,0 +1,13 @@
+{
+  "type": "API_ERROR",
+  "status": 400,
+  "code": "VALIDATION_ERROR",
+  "message": "El query param lastSync es obligatorio para el feed incremental de productos y debe venir informado.",
+  "path": "{{request.path}}",
+  "details": {
+    "lastSyncReceived": "{{val request.query.lastSync or=''}}",
+    "country": "{{val request.headers.X-country or='N/A'}}",
+    "traceId": "{{val request.headers.X-B3-TraceId or='N/A'}}",
+    "spanId": "{{val request.headers.X-B3-SpanId or='N/A'}}"
+  }
+}

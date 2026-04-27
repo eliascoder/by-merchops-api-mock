@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/shipments/{shipmentNumber}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/shipments/{shipmentNumber}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getShipmentsByShipmentnumber"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getShipmentsByShipmentnumber\",\n  \"summary\": \"Consultar shipment logístico.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/shipments/{shipmentNumber}\",\n  \"resource\": \"shipments shipmentNumber\",\n  \"keys\": {\n    \"shipmentNumber\": \"{{request.path.shipmentNumber}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

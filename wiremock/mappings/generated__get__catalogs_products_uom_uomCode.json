@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/products/uom/{uomCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/products/uom/{uomCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsProducts_uomByUomCode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsProducts_uomByUomCode\",\n  \"summary\": \"Consultar unidad de medida de producto.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/products/uom/{uomCode}\",\n  \"resource\": \"catalogs products uom uomCode\",\n  \"keys\": {\n    \"uomCode\": \"{{request.path.uomCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

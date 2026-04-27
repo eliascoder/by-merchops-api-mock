@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/transfer-types/{transferTypeCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/transfer-types/{transferTypeCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsTransferTypesByTransfertypecode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsTransferTypesByTransfertypecode\",\n  \"summary\": \"Consultar catálogo explícito transfer-types.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/transfer-types/{transferTypeCode}\",\n  \"resource\": \"catalogs transfer types transferTypeCode\",\n  \"keys\": {\n    \"transferTypeCode\": \"{{request.path.transferTypeCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

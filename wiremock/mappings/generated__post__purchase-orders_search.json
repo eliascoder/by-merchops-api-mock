@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/purchase-orders/search",
+  "priority": 100,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/purchase-orders/search"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postPurchaseOrdersSearch"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postPurchaseOrdersSearch\",\n  \"summary\": \"Buscar órdenes de compra.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/purchase-orders/search\",\n  \"type\": \"SearchResponse\",\n  \"page\": 0,\n  \"pageSize\": 50,\n  \"total\": 1,\n  \"hasMore\": false,\n  \"items\": [\n    {\n      \"id\": \"PURCHASE-ORDERS_SEARCH-001\",\n      \"description\": \"Baseline search item for purchase orders search\"\n    }\n  ]\n}"
+  }
+}

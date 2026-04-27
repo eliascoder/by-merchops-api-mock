@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/sales/exceptions",
+  "priority": 100,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/sales/exceptions"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postSalesExceptions"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postSalesExceptions\",\n  \"summary\": \"Registrar excepción del flujo de ventas.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/sales/exceptions\",\n  \"resource\": \"sales exceptions\",\n  \"status\": \"CREATED\",\n  \"message\": \"Resource created by baseline mapping.\",\n  \"id\": \"{{randomValue type='UUID'}}\"\n}"
+  }
+}

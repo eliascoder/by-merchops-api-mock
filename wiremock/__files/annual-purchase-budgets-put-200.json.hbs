@@ -1,0 +1,13 @@
+{
+  "resource": "AnnualPurchaseBudget",
+  "operation": "UPDATE",
+  "status": "UPDATED",
+  "purchaseBudgetNumber": "{{request.path.purchaseBudgetNumber}}",
+  "fiscalYear": "{{jsonPath request.body '$.fiscalYear'}}",
+  "message": "APB actualizada por el mock local.",
+  "country": "{{val request.headers.X-country or='N/A'}}",
+  "trace": {
+    "traceId": "{{val request.headers.X-B3-TraceId or='N/A'}}",
+    "spanId": "{{val request.headers.X-B3-SpanId or='N/A'}}"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/products/gtin/{gtinCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/products/gtin/{gtinCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsProducts_gtinByGtinCode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsProducts_gtinByGtinCode\",\n  \"summary\": \"Consultar tipo/formato GTIN.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/products/gtin/{gtinCode}\",\n  \"resource\": \"catalogs products gtin gtinCode\",\n  \"keys\": {\n    \"gtinCode\": \"{{request.path.gtinCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

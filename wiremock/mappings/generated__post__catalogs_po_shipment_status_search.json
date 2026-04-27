@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/catalogs/po/shipment/status/search",
+  "priority": 100,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/catalogs/po/shipment/status/search"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postCatalogsPo_shipment_statusSearch"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postCatalogsPo_shipment_statusSearch\",\n  \"summary\": \"Buscar estados de shipment de purchase order.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/catalogs/po/shipment/status/search\",\n  \"type\": \"SearchResponse\",\n  \"page\": 0,\n  \"pageSize\": 50,\n  \"total\": 1,\n  \"hasMore\": false,\n  \"items\": [\n    {\n      \"id\": \"CATALOGS_PO_SHIPMENT_STATUS_SEARCH-001\",\n      \"description\": \"Baseline search item for catalogs po shipment status search\"\n    }\n  ]\n}"
+  }
+}

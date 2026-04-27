@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/catalogs/products/class/search",
+  "priority": 100,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/catalogs/products/class/search"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postCatalogsProducts_classSearch"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postCatalogsProducts_classSearch\",\n  \"summary\": \"Buscar clases de producto.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/catalogs/products/class/search\",\n  \"type\": \"SearchResponse\",\n  \"page\": 0,\n  \"pageSize\": 50,\n  \"total\": 1,\n  \"hasMore\": false,\n  \"items\": [\n    {\n      \"id\": \"CATALOGS_PRODUCTS_CLASS_SEARCH-001\",\n      \"description\": \"Baseline search item for catalogs products class search\"\n    }\n  ]\n}"
+  }
+}

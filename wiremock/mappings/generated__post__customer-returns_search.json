@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/customer-returns/search",
+  "priority": 100,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/customer-returns/search"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postCustomerReturnsSearch"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postCustomerReturnsSearch\",\n  \"summary\": \"Buscar devoluciones de cliente.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/customer-returns/search\",\n  \"type\": \"SearchResponse\",\n  \"page\": 0,\n  \"pageSize\": 50,\n  \"total\": 1,\n  \"hasMore\": false,\n  \"items\": [\n    {\n      \"id\": \"CUSTOMER-RETURNS_SEARCH-001\",\n      \"description\": \"Baseline search item for customer returns search\"\n    }\n  ]\n}"
+  }
+}

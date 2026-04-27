@@ -1,0 +1,11 @@
+{
+  "type": "API_ERROR",
+  "status": 400,
+  "code": "INVALID_PATH_PARAMETER",
+  "message": "purchaseBudgetNumber no cumple el patrón esperado del mock.",
+  "path": "{{request.path}}",
+  "details": {
+    "purchaseBudgetNumber": "{{request.path.purchaseBudgetNumber}}",
+    "expectedPattern": "^[A-Z0-9-]{5,30}$"
+  }
+}

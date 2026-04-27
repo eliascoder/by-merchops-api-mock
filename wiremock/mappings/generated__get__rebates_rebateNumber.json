@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/rebates/{rebateNumber}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/rebates/{rebateNumber}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getRebatesByRebatenumber"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getRebatesByRebatenumber\",\n  \"summary\": \"Consultar rebate.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/rebates/{rebateNumber}\",\n  \"resource\": \"rebates rebateNumber\",\n  \"keys\": {\n    \"rebateNumber\": \"{{request.path.rebateNumber}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

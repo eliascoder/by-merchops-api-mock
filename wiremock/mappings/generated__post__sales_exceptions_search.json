@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/sales/exceptions/search",
+  "priority": 100,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/sales/exceptions/search"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postSalesExceptionsSearch"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postSalesExceptionsSearch\",\n  \"summary\": \"Buscar excepciones del flujo de ventas.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/sales/exceptions/search\",\n  \"type\": \"SearchResponse\",\n  \"page\": 0,\n  \"pageSize\": 50,\n  \"total\": 1,\n  \"hasMore\": false,\n  \"items\": [\n    {\n      \"id\": \"SALES_EXCEPTIONS_SEARCH-001\",\n      \"description\": \"Baseline search item for sales exceptions search\"\n    }\n  ]\n}"
+  }
+}

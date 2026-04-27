@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/exchange-rates/{exchangeRateCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/exchange-rates/{exchangeRateCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsExchangeRatesByExchangeRateCode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsExchangeRatesByExchangeRateCode\",\n  \"summary\": \"Consultar catálogo exchange-rates.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/exchange-rates/{exchangeRateCode}\",\n  \"resource\": \"catalogs exchange rates exchangeRateCode\",\n  \"keys\": {\n    \"exchangeRateCode\": \"{{request.path.exchangeRateCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

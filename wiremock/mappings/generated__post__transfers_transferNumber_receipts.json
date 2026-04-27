@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/transfers/{transferNumber}/receipts",
+  "priority": 110,
+  "request": {
+    "method": "POST",
+    "urlPathTemplate": "/mms/transfers/{transferNumber}/receipts"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postTransfersByTransfernumberReceipts"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postTransfersByTransfernumberReceipts\",\n  \"summary\": \"Registrar recepción de transferencia.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/transfers/{transferNumber}/receipts\",\n  \"resource\": \"transfers transferNumber receipts\",\n  \"status\": \"CREATED\",\n  \"message\": \"Resource created by baseline mapping.\",\n  \"id\": \"{{randomValue type='UUID'}}\"\n}"
+  }
+}

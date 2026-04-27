@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/receipts/{receiptNumber}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/receipts/{receiptNumber}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getReceiptsByReceiptnumber"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getReceiptsByReceiptnumber\",\n  \"summary\": \"Consultar recepción por business key.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/receipts/{receiptNumber}\",\n  \"resource\": \"receipts receiptNumber\",\n  \"keys\": {\n    \"receiptNumber\": \"{{request.path.receiptNumber}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

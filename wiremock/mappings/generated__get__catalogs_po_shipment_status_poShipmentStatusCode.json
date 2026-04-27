@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/po/shipment/status/{poShipmentStatusCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/po/shipment/status/{poShipmentStatusCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsPo_shipment_statusByPoShipmentStatusCode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsPo_shipment_statusByPoShipmentStatusCode\",\n  \"summary\": \"Consultar estado de shipment de purchase order.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/po/shipment/status/{poShipmentStatusCode}\",\n  \"resource\": \"catalogs po shipment status poShipmentStatusCode\",\n  \"keys\": {\n    \"poShipmentStatusCode\": \"{{request.path.poShipmentStatusCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

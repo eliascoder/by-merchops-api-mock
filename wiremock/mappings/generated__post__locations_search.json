@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/locations/search",
+  "priority": 100,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/locations/search"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postLocationsSearch"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postLocationsSearch\",\n  \"summary\": \"Buscar locaciones.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/locations/search\",\n  \"type\": \"SearchResponse\",\n  \"page\": 0,\n  \"pageSize\": 50,\n  \"total\": 1,\n  \"hasMore\": false,\n  \"items\": [\n    {\n      \"id\": \"LOCATIONS_SEARCH-001\",\n      \"description\": \"Baseline search item for locations search\"\n    }\n  ]\n}"
+  }
+}

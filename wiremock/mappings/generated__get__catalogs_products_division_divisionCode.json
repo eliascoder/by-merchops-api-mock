@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/products/division/{divisionCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/products/division/{divisionCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsProducts_divisionByDivisionCode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsProducts_divisionByDivisionCode\",\n  \"summary\": \"Consultar división de producto.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/products/division/{divisionCode}\",\n  \"resource\": \"catalogs products division divisionCode\",\n  \"keys\": {\n    \"divisionCode\": \"{{request.path.divisionCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

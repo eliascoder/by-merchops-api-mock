@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/transfer/action-codes/{transferActionCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/transfer/action-codes/{transferActionCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsTransfer_actionCodesByTransferActionCode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsTransfer_actionCodesByTransferActionCode\",\n  \"summary\": \"Consultar código de acción de transferencia.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/transfer/action-codes/{transferActionCode}\",\n  \"resource\": \"catalogs transfer action codes transferActionCode\",\n  \"keys\": {\n    \"transferActionCode\": \"{{request.path.transferActionCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

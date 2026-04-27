@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/case-packs/{casePackNumber}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/case-packs/{casePackNumber}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCasePacksByCasepacknumber"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCasePacksByCasepacknumber\",\n  \"summary\": \"Consultar case pack por business key.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/case-packs/{casePackNumber}\",\n  \"resource\": \"case packs casePackNumber\",\n  \"keys\": {\n    \"casePackNumber\": \"{{request.path.casePackNumber}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/delivery-estimates/calculate",
+  "priority": 100,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/delivery-estimates/calculate"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postDeliveryEstimatesCalculate"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postDeliveryEstimatesCalculate\",\n  \"summary\": \"Calcular ETA / fecha promesa.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/delivery-estimates/calculate\",\n  \"resource\": \"delivery estimates calculate\",\n  \"status\": \"CREATED\",\n  \"message\": \"Resource created by baseline mapping.\",\n  \"id\": \"{{randomValue type='UUID'}}\"\n}"
+  }
+}

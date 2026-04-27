@@ -1,0 +1,17 @@
+{
+  "name": "[manual] POST /mms/annual-purchase-budgets - invalid body",
+  "priority": 20,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/annual-purchase-budgets"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "manual-priority"
+    },
+    "transformers": ["response-template"],
+    "bodyFileName": "annual-purchase-budgets-post-400.json.hbs"
+  }
+}

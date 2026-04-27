@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/transaction/codes/{transactionCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/transaction/codes/{transactionCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsTransaction_codesByTransactionCode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsTransaction_codesByTransactionCode\",\n  \"summary\": \"Consultar código de transacción.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/transaction/codes/{transactionCode}\",\n  \"resource\": \"catalogs transaction codes transactionCode\",\n  \"keys\": {\n    \"transactionCode\": \"{{request.path.transactionCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

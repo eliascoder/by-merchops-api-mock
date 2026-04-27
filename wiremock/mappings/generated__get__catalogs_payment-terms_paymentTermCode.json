@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/payment-terms/{paymentTermCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/payment-terms/{paymentTermCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsPaymentTermsByPaymentTermCode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsPaymentTermsByPaymentTermCode\",\n  \"summary\": \"Consultar término de pago.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/payment-terms/{paymentTermCode}\",\n  \"resource\": \"catalogs payment terms paymentTermCode\",\n  \"keys\": {\n    \"paymentTermCode\": \"{{request.path.paymentTermCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

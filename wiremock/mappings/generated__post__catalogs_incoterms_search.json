@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/catalogs/incoterms/search",
+  "priority": 100,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/catalogs/incoterms/search"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postCatalogsIncotermsSearch"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postCatalogsIncotermsSearch\",\n  \"summary\": \"Buscar incoterms.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/catalogs/incoterms/search\",\n  \"type\": \"SearchResponse\",\n  \"page\": 0,\n  \"pageSize\": 50,\n  \"total\": 1,\n  \"hasMore\": false,\n  \"items\": [\n    {\n      \"id\": \"CATALOGS_INCOTERMS_SEARCH-001\",\n      \"description\": \"Baseline search item for catalogs incoterms search\"\n    }\n  ]\n}"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/locations/{locationNumber}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/locations/{locationNumber}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getLocationsByLocationnumber"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getLocationsByLocationnumber\",\n  \"summary\": \"Consultar locación por business key.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/locations/{locationNumber}\",\n  \"resource\": \"locations locationNumber\",\n  \"keys\": {\n    \"locationNumber\": \"{{request.path.locationNumber}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

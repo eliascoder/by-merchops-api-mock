@@ -1,0 +1,7 @@
+{
+  "businessKey": "RCV-{{jsonPath request.body '$.header.receivingSessionId'}}",
+  "status": "CREATED",
+  "message": "Receipt registered for org {{jsonPath request.body '$.header.organizationNumber'}}, PO {{jsonPath request.body '$.lines[0].purchaseOrderNumber'}}{{#if (jsonPath request.body '$.lines[0].vendorNumber')}}, vendor {{jsonPath request.body '$.lines[0].vendorNumber'}}{{/if}}, product {{jsonPath request.body '$.lines[0].productNumber'}}.",
+  "processedAt": {{jsonPath request.body '$.header.receivingSessionId'}}000,
+  "traceId": "{{val request.headers.X-B3-TraceId or='N/A'}}"
+}

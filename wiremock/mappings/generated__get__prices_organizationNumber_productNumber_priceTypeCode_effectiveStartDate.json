@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/prices/{organizationNumber}/{productNumber}/{priceTypeCode}/{effectiveStartDate}",
+  "priority": 140,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/prices/{organizationNumber}/{productNumber}/{priceTypeCode}/{effectiveStartDate}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getPricesByOrganizationnumberByProductnumberByPricetypecodeByEffectivestartdate"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getPricesByOrganizationnumberByProductnumberByPricetypecodeByEffectivestartdate\",\n  \"summary\": \"Consultar precio por clave compuesta.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/prices/{organizationNumber}/{productNumber}/{priceTypeCode}/{effectiveStartDate}\",\n  \"resource\": \"prices organizationNumber productNumber priceTypeCode effectiveStartDate\",\n  \"keys\": {\n    \"organizationNumber\": \"{{request.path.organizationNumber}}\",\n    \"productNumber\": \"{{request.path.productNumber}}\",\n    \"priceTypeCode\": \"{{request.path.priceTypeCode}}\",\n    \"effectiveStartDate\": \"{{request.path.effectiveStartDate}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "[manual] GET /mms/catalogs/countries/{countryCode} - unknown country",
+  "priority": 20,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/countries/{countryCode}",
+    "pathParameters": {
+      "countryCode": {
+        "doesNotMatch": "^(SV|GT|HN|NI|CR|PA)$"
+      }
+    }
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "manual-priority"
+    },
+    "transformers": ["response-template"],
+    "bodyFileName": "api-error-404.json.hbs"
+  }
+}

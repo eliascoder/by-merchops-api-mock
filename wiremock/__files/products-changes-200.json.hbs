@@ -1,0 +1,312 @@
+{
+  "type": "ChangeFeed",
+  "entity": "Product",
+  "mock": true,
+  "lastSyncApplied": "{{request.query.lastSync}}",
+  "nextSync": "7605",
+  "hasMore": false,
+  "count": 4,
+  "country": "{{val request.headers.X-country or='SV'}}",
+  "trace": {
+    "traceId": "{{val request.headers.X-B3-TraceId or='N/A'}}",
+    "spanId": "{{val request.headers.X-B3-SpanId or='N/A'}}"
+  },
+  "items": [
+    {
+      "core": {
+        "batchNumber": 7605,
+        "productNumber": "FUR-SOF-LINCOLN-GRY-3P",
+        "productLevelId": 0,
+        "transactionType": "C",
+        "productParentNumber": "FUR-SOF-LINCOLN",
+        "productName": "Sofa seccional Lincoln gris 3 puestos",
+        "isStyle": "F"
+      },
+      "dimensions": {
+        "dimTechKey": 1001,
+        "transactionType": "C",
+        "prdPdhName": "COLOR",
+        "prdPddSeq": 1,
+        "prdPddCode": "GRY",
+        "prdPddName": "Gris"
+      },
+      "descriptions": [
+        {
+          "batchNum": 7605,
+          "auditNumber": 10001,
+          "prdLvlNumber": "FUR-SOF-LINCOLN-GRY-3P",
+          "tranType": "C",
+          "prdDesc": "Sofa tapizado en tela gris con estructura de madera seca y cojines de alta densidad.",
+          "prdDescName": "LONG_DESC"
+        }
+      ],
+      "attributes": [
+        {
+          "batchNumber": 7605,
+          "controlNumber": 1,
+          "productNumber": "FUR-SOF-LINCOLN-GRY-3P",
+          "organizationNumber": 100,
+          "atrTypTechKey": 501,
+          "atrTypeDesc": "CATEGORY",
+          "atrIsValue": "T"
+        },
+        {
+          "batchNumber": 7605,
+          "controlNumber": 2,
+          "productNumber": "FUR-SOF-LINCOLN-GRY-3P",
+          "organizationNumber": 100,
+          "atrTypTechKey": 502,
+          "atrTypeDesc": "MATERIAL",
+          "atrIsValue": "T"
+        }
+      ],
+      "gtinUpcs": [
+        {
+          "batchNumber": 7605,
+          "upcNumber": 7701001000011,
+          "transactionType": "C",
+          "productNumber": "FUR-SOF-LINCOLN-GRY-3P",
+          "prdPrice": 899.99
+        }
+      ],
+      "additionalFields": [
+        {
+          "auditNumber": 10001,
+          "transactionType": "C",
+          "productNumber": "FUR-SOF-LINCOLN-GRY-3P",
+          "fieldCode": "BR",
+          "entityName": "PRDMSTEE",
+          "value": "Nordic Home"
+        },
+        {
+          "auditNumber": 10002,
+          "transactionType": "C",
+          "productNumber": "FUR-SOF-LINCOLN-GRY-3P",
+          "fieldCode": "WH",
+          "entityName": "PRDMSTEE",
+          "value": "12_MONTHS"
+        }
+      ]
+    },
+    {
+      "core": {
+        "batchNumber": 7605,
+        "productNumber": "HOME-BEDDING-AURORA-QN-WHT",
+        "productLevelId": 0,
+        "transactionType": "A",
+        "productParentNumber": "HOME-BEDDING-AURORA",
+        "productName": "Juego de sabanas Aurora queen blanco",
+        "isStyle": "F"
+      },
+      "dimensions": {
+        "dimTechKey": 1002,
+        "transactionType": "A",
+        "prdPdhName": "SIZE",
+        "prdPddSeq": 1,
+        "prdPddCode": "QN",
+        "prdPddName": "Queen"
+      },
+      "descriptions": [
+        {
+          "batchNum": 7605,
+          "auditNumber": 10003,
+          "prdLvlNumber": "HOME-BEDDING-AURORA-QN-WHT",
+          "tranType": "A",
+          "prdDesc": "Set de 4 piezas en microfibra suave, ideal para dormitorio principal.",
+          "prdDescName": "LONG_DESC"
+        }
+      ],
+      "attributes": [
+        {
+          "batchNumber": 7605,
+          "controlNumber": 3,
+          "productNumber": "HOME-BEDDING-AURORA-QN-WHT",
+          "organizationNumber": 100,
+          "atrTypTechKey": 503,
+          "atrTypeDesc": "DEPARTMENT",
+          "atrIsValue": "T"
+        },
+        {
+          "batchNumber": 7605,
+          "controlNumber": 4,
+          "productNumber": "HOME-BEDDING-AURORA-QN-WHT",
+          "organizationNumber": 100,
+          "atrTypTechKey": 504,
+          "atrTypeDesc": "FABRIC",
+          "atrIsValue": "T"
+        }
+      ],
+      "gtinUpcs": [
+        {
+          "batchNumber": 7605,
+          "upcNumber": 7701001000028,
+          "transactionType": "A",
+          "productNumber": "HOME-BEDDING-AURORA-QN-WHT",
+          "prdPrice": 49.99
+        }
+      ],
+      "additionalFields": [
+        {
+          "auditNumber": 10004,
+          "transactionType": "A",
+          "productNumber": "HOME-BEDDING-AURORA-QN-WHT",
+          "fieldCode": "SE",
+          "entityName": "PRDMSTEE",
+          "value": "HOME"
+        }
+      ]
+    },
+    {
+      "core": {
+        "batchNumber": 7605,
+        "productNumber": "WB-REF-MABE-18CF-INOX",
+        "productLevelId": 0,
+        "transactionType": "C",
+        "productParentNumber": "WB-REF-MABE-18CF",
+        "productName": "Refrigeradora Mabe inverter 18 pies inox",
+        "isStyle": "F"
+      },
+      "dimensions": {
+        "dimTechKey": 1003,
+        "transactionType": "C",
+        "prdPdhName": "FINISH",
+        "prdPddSeq": 1,
+        "prdPddCode": "INOX",
+        "prdPddName": "Inoxidable"
+      },
+      "descriptions": [
+        {
+          "batchNum": 7605,
+          "auditNumber": 10005,
+          "prdLvlNumber": "WB-REF-MABE-18CF-INOX",
+          "tranType": "C",
+          "prdDesc": "Refrigeradora top mount con tecnologia inverter, dispenser interno y ahorro energetico.",
+          "prdDescName": "LONG_DESC"
+        }
+      ],
+      "attributes": [
+        {
+          "batchNumber": 7605,
+          "controlNumber": 5,
+          "productNumber": "WB-REF-MABE-18CF-INOX",
+          "organizationNumber": 110,
+          "atrTypTechKey": 505,
+          "atrTypeDesc": "ENERGY_CLASS",
+          "atrIsValue": "T"
+        },
+        {
+          "batchNumber": 7605,
+          "controlNumber": 6,
+          "productNumber": "WB-REF-MABE-18CF-INOX",
+          "organizationNumber": 110,
+          "atrTypTechKey": 506,
+          "atrTypeDesc": "CAPACITY_CF",
+          "atrIsValue": "T"
+        }
+      ],
+      "gtinUpcs": [
+        {
+          "batchNumber": 7605,
+          "upcNumber": 7701001000035,
+          "transactionType": "C",
+          "productNumber": "WB-REF-MABE-18CF-INOX",
+          "prdPrice": 1149.0
+        }
+      ],
+      "additionalFields": [
+        {
+          "auditNumber": 10006,
+          "transactionType": "C",
+          "productNumber": "WB-REF-MABE-18CF-INOX",
+          "fieldCode": "BR",
+          "entityName": "PRDMSTEE",
+          "value": "Mabe"
+        },
+        {
+          "auditNumber": 10007,
+          "transactionType": "C",
+          "productNumber": "WB-REF-MABE-18CF-INOX",
+          "fieldCode": "WH",
+          "entityName": "PRDMSTEE",
+          "value": "24_MONTHS_COMPRESSOR"
+        }
+      ]
+    },
+    {
+      "core": {
+        "batchNumber": 7605,
+        "productNumber": "ELEC-AFRY-OSTER-6L-BLK",
+        "productLevelId": 0,
+        "transactionType": "C",
+        "productParentNumber": "ELEC-AFRY-OSTER-6L",
+        "productName": "Freidora de aire Oster digital 6 litros negra",
+        "isStyle": "F"
+      },
+      "dimensions": {
+        "dimTechKey": 1004,
+        "transactionType": "C",
+        "prdPdhName": "COLOR",
+        "prdPddSeq": 1,
+        "prdPddCode": "BLK",
+        "prdPddName": "Negro"
+      },
+      "descriptions": [
+        {
+          "batchNum": 7605,
+          "auditNumber": 10008,
+          "prdLvlNumber": "ELEC-AFRY-OSTER-6L-BLK",
+          "tranType": "C",
+          "prdDesc": "Freidora de aire con panel digital, 8 programas y canasta antiadherente para cocina del hogar.",
+          "prdDescName": "LONG_DESC"
+        }
+      ],
+      "attributes": [
+        {
+          "batchNumber": 7605,
+          "controlNumber": 7,
+          "productNumber": "ELEC-AFRY-OSTER-6L-BLK",
+          "organizationNumber": 120,
+          "atrTypTechKey": 507,
+          "atrTypeDesc": "POWER_WATTS",
+          "atrIsValue": "T"
+        },
+        {
+          "batchNumber": 7605,
+          "controlNumber": 8,
+          "productNumber": "ELEC-AFRY-OSTER-6L-BLK",
+          "organizationNumber": 120,
+          "atrTypTechKey": 508,
+          "atrTypeDesc": "SMALL_APPLIANCE",
+          "atrIsValue": "T"
+        }
+      ],
+      "gtinUpcs": [
+        {
+          "batchNumber": 7605,
+          "upcNumber": 7701001000042,
+          "transactionType": "C",
+          "productNumber": "ELEC-AFRY-OSTER-6L-BLK",
+          "prdPrice": 129.99
+        }
+      ],
+      "additionalFields": [
+        {
+          "auditNumber": 10009,
+          "transactionType": "C",
+          "productNumber": "ELEC-AFRY-OSTER-6L-BLK",
+          "fieldCode": "BR",
+          "entityName": "PRDMSTEE",
+          "value": "Oster"
+        },
+        {
+          "auditNumber": 10010,
+          "transactionType": "C",
+          "productNumber": "ELEC-AFRY-OSTER-6L-BLK",
+          "fieldCode": "WH",
+          "entityName": "PRDMSTEE",
+          "value": "12_MONTHS"
+        }
+      ]
+    }
+  ]
+}

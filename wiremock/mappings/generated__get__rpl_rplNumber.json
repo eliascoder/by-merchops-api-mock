@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/rpl/{rplNumber}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/rpl/{rplNumber}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getRplByRplnumber"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getRplByRplnumber\",\n  \"summary\": \"Consultar RPL.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/rpl/{rplNumber}\",\n  \"resource\": \"rpl rplNumber\",\n  \"keys\": {\n    \"rplNumber\": \"{{request.path.rplNumber}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

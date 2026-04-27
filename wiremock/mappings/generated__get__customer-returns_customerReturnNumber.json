@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/customer-returns/{customerReturnNumber}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/customer-returns/{customerReturnNumber}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCustomerReturnsByCustomerreturnnumber"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCustomerReturnsByCustomerreturnnumber\",\n  \"summary\": \"Consultar devolución de cliente.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/customer-returns/{customerReturnNumber}\",\n  \"resource\": \"customer returns customerReturnNumber\",\n  \"keys\": {\n    \"customerReturnNumber\": \"{{request.path.customerReturnNumber}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

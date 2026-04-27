@@ -1,0 +1,46 @@
+{
+  "type": "ChangeFeed",
+  "entity": "AccountingEntry",
+  "mock": true,
+  "lastSyncApplied": "{{request.query.lastSync}}",
+  "nextSync": "2026-01-15T10:45:00Z",
+  "hasMore": false,
+  "count": 3,
+  "country": "{{val request.headers.X-country or='N/A'}}",
+  "trace": {
+    "traceId": "{{val request.headers.X-B3-TraceId or='N/A'}}",
+    "spanId": "{{val request.headers.X-B3-SpanId or='N/A'}}"
+  },
+  "items": [
+    {
+      "changeType": "UPDATED",
+      "accountingEntryNumber": "AE-10001",
+      "organizationNumber": "100",
+      "postingDate": "2026-01-10",
+      "transactionDate": "2026-01-09",
+      "currencyCode": "USD",
+      "amount": 1540.25,
+      "statusCode": "POSTED"
+    },
+    {
+      "changeType": "CREATED",
+      "accountingEntryNumber": "AE-10002",
+      "organizationNumber": "110",
+      "postingDate": "2026-01-11",
+      "transactionDate": "2026-01-10",
+      "currencyCode": "USD",
+      "amount": 820.10,
+      "statusCode": "PENDING"
+    },
+    {
+      "changeType": "DELETED",
+      "accountingEntryNumber": "AE-10003",
+      "organizationNumber": "120",
+      "postingDate": "2026-01-12",
+      "transactionDate": "2026-01-12",
+      "currencyCode": "USD",
+      "amount": 0,
+      "statusCode": "CANCELLED"
+    }
+  ]
+}

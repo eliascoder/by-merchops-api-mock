@@ -1,0 +1,23 @@
+{
+  "name": "[manual] GET /mms/products/{productNumber} - retail furniture fallback",
+  "priority": 20,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/products/{productNumber}",
+    "pathParameters": {
+      "productNumber": {
+        "doesNotMatch": "^(SKU-300789|SKU-401245|SKU-502678)$"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "manual-priority",
+      "X-Mock-Operation": "getProductsByProductnumber"
+    },
+    "transformers": ["response-template"],
+    "bodyFileName": "product-get-default-200.json.hbs"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "[manual] PUT /mms/annual-purchase-budgets/{purchaseBudgetNumber} - valid body",
+  "priority": 10,
+  "request": {
+    "method": "PUT",
+    "urlPathTemplate": "/mms/annual-purchase-budgets/{purchaseBudgetNumber}",
+    "pathParameters": {
+      "purchaseBudgetNumber": {
+        "matches": "^[A-Z0-9-]{5,30}$"
+      }
+    },
+    "headers": {
+      "Content-Type": {
+        "contains": "application/json"
+      }
+    },
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": "$.fiscalYear"
+      },
+      {
+        "matchesJsonPath": "$.organizationNumbers[0]"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "manual-priority"
+    },
+    "transformers": ["response-template"],
+    "bodyFileName": "annual-purchase-budgets-put-200.json.hbs"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "businessKey": "{{jsonPath request.body '$.lines[0].transRef'}}",
+  "status": "CREATED",
+  "message": "Sales transaction {{jsonPath request.body '$.lines[0].transRef'}} registered for org {{jsonPath request.body '$.lines[0].transOrgLvlNumber'}}, product {{jsonPath request.body '$.lines[0].transPrdLvlNumber'}}, qty {{jsonPath request.body '$.lines[0].transQty'}}, amount {{jsonPath request.body '$.lines[0].transExtRetl'}} {{jsonPath request.body '$.lines[0].transCurrCode'}}.",
+  "processedAt": {{jsonPath request.body '$.header.transSession'}}000,
+  "traceId": "{{val request.headers.X-B3-TraceId or='N/A'}}"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/supplier-returns/search",
+  "priority": 100,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/supplier-returns/search"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postSupplierReturnsSearch"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postSupplierReturnsSearch\",\n  \"summary\": \"Buscar devoluciones a proveedor.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/supplier-returns/search\",\n  \"type\": \"SearchResponse\",\n  \"page\": 0,\n  \"pageSize\": 50,\n  \"total\": 1,\n  \"hasMore\": false,\n  \"items\": [\n    {\n      \"id\": \"SUPPLIER-RETURNS_SEARCH-001\",\n      \"description\": \"Baseline search item for supplier returns search\"\n    }\n  ]\n}"
+  }
+}

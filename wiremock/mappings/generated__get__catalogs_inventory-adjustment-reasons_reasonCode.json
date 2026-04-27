@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/inventory-adjustment-reasons/{reasonCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/inventory-adjustment-reasons/{reasonCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsInventoryAdjustmentReasonsByReasoncode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsInventoryAdjustmentReasonsByReasoncode\",\n  \"summary\": \"Consultar catálogo explícito inventory-adjustment-reasons.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/inventory-adjustment-reasons/{reasonCode}\",\n  \"resource\": \"catalogs inventory adjustment reasons reasonCode\",\n  \"keys\": {\n    \"reasonCode\": \"{{request.path.reasonCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

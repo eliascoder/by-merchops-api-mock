@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/po/distribution-method/{poDistributionMethodCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/po/distribution-method/{poDistributionMethodCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsPo_distributionMethodByPoDistributionMethodCode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsPo_distributionMethodByPoDistributionMethodCode\",\n  \"summary\": \"Consultar método de distribución de purchase order.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/po/distribution-method/{poDistributionMethodCode}\",\n  \"resource\": \"catalogs po distribution method poDistributionMethodCode\",\n  \"keys\": {\n    \"poDistributionMethodCode\": \"{{request.path.poDistributionMethodCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

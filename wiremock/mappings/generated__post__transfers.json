@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/transfers",
+  "priority": 100,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/transfers"
+  },
+  "response": {
+    "status": 201,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postTransfers"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postTransfers\",\n  \"summary\": \"Crear transferencia.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/transfers\",\n  \"resource\": \"transfers\",\n  \"status\": \"CREATED\",\n  \"message\": \"Resource created by baseline mapping.\",\n  \"id\": \"{{randomValue type='UUID'}}\"\n}"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "[manual] GET /mms/accounting/entries/changes - success",
+  "priority": 10,
+  "request": {
+    "method": "GET",
+    "urlPath": "/mms/accounting/entries/changes",
+    "queryParameters": {
+      "lastSync": {
+        "matches": ".+"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "manual-priority",
+      "X-country": "{{val request.headers.X-country or='N/A'}}",
+      "X-B3-TraceId": "{{val request.headers.X-B3-TraceId or='mock-trace'}}",
+      "X-B3-SpanId": "{{val request.headers.X-B3-SpanId or='mock-span'}}"
+    },
+    "transformers": ["response-template"],
+    "bodyFileName": "accounting-entries-changes-200.json.hbs"
+  }
+}

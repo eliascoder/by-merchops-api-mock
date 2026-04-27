@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/cap-chain/{capChainCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/cap-chain/{capChainCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsCapChainByCapChainCode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsCapChainByCapChainCode\",\n  \"summary\": \"Consultar catálogo cap-chain.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/cap-chain/{capChainCode}\",\n  \"resource\": \"catalogs cap chain capChainCode\",\n  \"keys\": {\n    \"capChainCode\": \"{{request.path.capChainCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

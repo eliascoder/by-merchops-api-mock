@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/reports/codes/{reportCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/reports/codes/{reportCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsReports_codesByReportCode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsReports_codesByReportCode\",\n  \"summary\": \"Consultar código de reporte.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/reports/codes/{reportCode}\",\n  \"resource\": \"catalogs reports codes reportCode\",\n  \"keys\": {\n    \"reportCode\": \"{{request.path.reportCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

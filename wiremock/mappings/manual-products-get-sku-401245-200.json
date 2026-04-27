@@ -1,0 +1,23 @@
+{
+  "name": "[manual] GET /mms/products/{productNumber} - SKU-401245 queen bed",
+  "priority": 11,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/products/{productNumber}",
+    "pathParameters": {
+      "productNumber": {
+        "matches": "^SKU-401245$"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "manual-priority",
+      "X-Mock-Operation": "getProductsByProductnumber"
+    },
+    "transformers": ["response-template"],
+    "bodyFileName": "product-get-sku-401245-200.json.hbs"
+  }
+}

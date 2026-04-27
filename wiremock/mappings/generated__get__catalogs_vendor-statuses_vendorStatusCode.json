@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] GET /mms/catalogs/vendor-statuses/{vendorStatusCode}",
+  "priority": 110,
+  "request": {
+    "method": "GET",
+    "urlPathTemplate": "/mms/catalogs/vendor-statuses/{vendorStatusCode}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "getCatalogsVendorStatusesByVendorstatuscode"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"getCatalogsVendorStatusesByVendorstatuscode\",\n  \"summary\": \"Consultar catálogo explícito vendor-statuses.\",\n  \"method\": \"GET\",\n  \"path\": \"/mms/catalogs/vendor-statuses/{vendorStatusCode}\",\n  \"resource\": \"catalogs vendor statuses vendorStatusCode\",\n  \"keys\": {\n    \"vendorStatusCode\": \"{{request.path.vendorStatusCode}}\"\n  },\n  \"status\": \"FOUND\"\n}"
+  }
+}

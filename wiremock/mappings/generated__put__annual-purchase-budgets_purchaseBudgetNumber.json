@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] PUT /mms/annual-purchase-budgets/{purchaseBudgetNumber}",
+  "priority": 110,
+  "request": {
+    "method": "PUT",
+    "urlPathTemplate": "/mms/annual-purchase-budgets/{purchaseBudgetNumber}"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "putAnnualPurchaseBudgetsByPurchasebudgetnumber"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"putAnnualPurchaseBudgetsByPurchasebudgetnumber\",\n  \"summary\": \"Actualizar APB por clave de negocio.\",\n  \"method\": \"PUT\",\n  \"path\": \"/mms/annual-purchase-budgets/{purchaseBudgetNumber}\",\n  \"resource\": \"annual purchase budgets purchaseBudgetNumber\",\n  \"status\": \"UPDATED\",\n  \"message\": \"Resource updated by baseline mapping.\",\n  \"keys\": {\n    \"purchaseBudgetNumber\": \"{{request.path.purchaseBudgetNumber}}\"\n  }\n}"
+  }
+}

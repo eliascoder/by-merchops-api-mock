@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/promotions",
+  "priority": 100,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/promotions"
+  },
+  "response": {
+    "status": 201,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postPromotions"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postPromotions\",\n  \"summary\": \"Crear promoción.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/promotions\",\n  \"resource\": \"promotions\",\n  \"status\": \"CREATED\",\n  \"message\": \"Resource created by baseline mapping.\",\n  \"id\": \"{{randomValue type='UUID'}}\"\n}"
+  }
+}

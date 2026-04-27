@@ -1,0 +1,20 @@
+{
+  "name": "[baseline] POST /mms/catalogs/reports/codes/search",
+  "priority": 100,
+  "request": {
+    "method": "POST",
+    "urlPath": "/mms/catalogs/reports/codes/search"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Mock-Source": "baseline-generated",
+      "X-Mock-Operation": "postCatalogsReports_codesSearch"
+    },
+    "transformers": [
+      "response-template"
+    ],
+    "body": "{\n  \"mock\": true,\n  \"source\": \"baseline-generated\",\n  \"operationId\": \"postCatalogsReports_codesSearch\",\n  \"summary\": \"Buscar códigos de reporte.\",\n  \"method\": \"POST\",\n  \"path\": \"/mms/catalogs/reports/codes/search\",\n  \"type\": \"SearchResponse\",\n  \"page\": 0,\n  \"pageSize\": 50,\n  \"total\": 1,\n  \"hasMore\": false,\n  \"items\": [\n    {\n      \"id\": \"CATALOGS_REPORTS_CODES_SEARCH-001\",\n      \"description\": \"Baseline search item for catalogs reports codes search\"\n    }\n  ]\n}"
+  }
+}
